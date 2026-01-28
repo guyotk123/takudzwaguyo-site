@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Takudzwa Guyo | IT Specialist</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #0f1c2e;
+      color: #ffffff;
+    }
+    header {
+      background: linear-gradient(to right, #1f3b57, #0f1c2e);
+      padding: 40px;
+      text-align: center;
+    }
+    header h1 {
+      font-size: 2.5em;
+      margin: 0;
+    }
+    header p {
+      font-size: 1.2em;
+      color: #a0c4ff;
+    }
+    nav {
+      margin-top: 20px;
+    }
+    nav a {
+      color: #ffffff;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    section {
+      padding: 40px 20px;
+      max-width: 800px;
+      margin: auto;
+    }
+    h2 {
+      color: #a0c4ff;
+    }
+    footer {
+      text-align: center;
+      padding: 20px;
+      background-color: #1f3b57;
+      color: #ccc;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Takudzwa Guyo</h1>
+    <p>Information Technology Specialist</p>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <p>
+      I'm passionate about leveraging technology to solve real-world problems. With a background in IT and a drive for innovation, I specialize in [insert your specialties here].
+    </p>
+  </section>
+
+  <section id="skills">
+    <h2>Skills & Technologies</h2>
+    <ul>
+      <li>Web Development (HTML,SCRATCH,CSS, JavaScript)</li>
+      <li>Networking & Security</li>
+      <li>Cloud Computing</li>
+      <li>Database Management</li>
+      <li>Python & Automation</li>
+    </ul>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <ul>
+      <li><strong>Smart Home Dashboard</strong> – IoT-based control panel for home automation.</li>
+      <li><strong>Cybersecurity Toolkit</strong> – A suite of tools for penetration testing and threat analysis.</li>
+      <li><strong>Portfolio Website</strong> – This very site, built to showcase my work and connect professionally.</li>
+    </ul>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>Email: tg7yotk@gmail.com</p>
+    <p>LinkedIn: <a href="https://linkedin.com/in/takudzwaguyo" style="color:#a0c4ff;">linkedin.com/in/takudzwaguyo</a></p>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 Takudzwa Guyo. All rights reserved.</p>
+  </footer>
+</body>
+</html>
